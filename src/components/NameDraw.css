@@ -1,0 +1,22 @@
+.name-draw {
+  flex-direction: column;
+  gap: 40px;
+}
+
+.name {
+  width: 705px;
+  max-width: 90vw;
+}
+
+.name path {
+  fill: #111;
+  fill-opacity: 0;
+  stroke: #111;
+  stroke-width: 1.5;
+}
+
+.btn {
+  padding: 10px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}

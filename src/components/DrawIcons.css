@@ -1,0 +1,38 @@
+.draw-icons {
+  background-color: #000;
+  gap: 40px;
+}
+
+.draw-icons svg path {
+  stroke-width: 10;
+  fill: transparent;
+  stroke: var(--color);
+  stroke-dasharray: var(--len);
+  stroke-dashoffset: 0;
+}
+
+@keyframes draw {
+  0% {
+    stroke-dashoffset: 0;
+  }
+
+  50% {
+    stroke-dashoffset: var(--len);
+  }
+
+  80% {
+    stroke-dashoffset: calc(var(--len) * 2);
+    fill: transparent;
+  }
+
+  100% {
+    stroke-dashoffset: calc(var(--len) * 2);
+    fill: var(--color);
+  }
+
+}
+
+
+.draw-icons svg:hover path {
+  animation: draw 3s 1 ease-in-out forwards;
+}
