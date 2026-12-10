@@ -1,0 +1,40 @@
+.day-night {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* 낮 배경 그라데이션 */
+  background: linear-gradient(0deg, rgb(74, 197, 255) 0%, rgb(214, 209, 255) 100%);
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* 밤 배경 그라데이션을 별도 레이어로 겹침 */
+.day-night::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgb(2, 0, 36) 0%, rgb(0, 212, 255) 100%);
+  opacity: 0;
+  /* animejs의 duration: 1000, ease: 'inOutCirc'와 동일한 속도로 전환 */
+  transition: opacity 1s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+  z-index: -1;
+}
+
+/* .night 클래스가 붙으면 밤 배경 레이어가 서서히 나타남 */
+.day-night.night::before {
+  opacity: 1;
+}
+
+.day-night h1 {
+  font-size: 100px;
+  color: #fff58c;
+  text-transform: uppercase;
+  cursor: pointer;
+  user-select: none;
+  /* 클릭할 때 텍스트 드래그 방지 */
+}
+
+.space {
+  width: 200px;
+  height: 200px;
+}

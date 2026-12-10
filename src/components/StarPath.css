@@ -1,0 +1,33 @@
+.star-path {
+  background-color: #000;
+}
+
+.stage {
+  position: relative;
+  width: 530px;
+  /* viewBox 크기와 똑같이: 1 단위 = 1px */
+  height: 530px;
+}
+
+.star {
+  width: 100%;
+  height: 100%;
+}
+
+.star path {
+  stroke: rgb(0, 255, 106);
+  stroke-width: 2;
+  fill: transparent;
+}
+
+.ico {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 15px;
+  height: 15px;
+  margin: -7.5px 0 0 -7.5px;
+  /* 네모의 가운데가 선 위에 오도록 */
+  background-color: rgb(0, 255, 106);
+  opacity: 0;
+}
