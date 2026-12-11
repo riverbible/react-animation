@@ -1,0 +1,18 @@
+.typing {
+  background-color: #111;
+}
+
+.typing h2 {
+  font-size: 40px;
+  color: #fff;
+}
+
+.cursor {
+  animation: blink 0.8s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
