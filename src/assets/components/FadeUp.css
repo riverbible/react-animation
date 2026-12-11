@@ -1,0 +1,25 @@
+.fade-up {
+  flex-direction: column;
+  gap: 30px;
+  height: auto;
+  min-height: 100vh;
+  padding: 100px 0;
+  background-color: sandybrown;
+}
+
+.fade-box {
+  width: 300px;
+  padding: 40px;
+  text-align: center;
+  font-size: 24px;
+  background: #eef3ff;
+  border-radius: 16px;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+
+.fade-box.show {
+  opacity: 1;
+  transform: translateY(0);
+}
