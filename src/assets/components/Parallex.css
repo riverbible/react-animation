@@ -1,0 +1,32 @@
+.parallax {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#1a1440, #3b2a7a);
+}
+
+.layer {
+  position: absolute;
+}
+
+.sun {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: #ffcf5a;
+  top: 15%;
+  right: 20%;
+}
+
+.hill {
+  width: 140%;
+  height: 50%;
+  left: -20%;
+  bottom: -20%;
+  background: #4b3fa8;
+  border-radius: 50% 50% 0 0;
+}
+
+.title {
+  color: #fff;
+  font-size: 90px;
+}
