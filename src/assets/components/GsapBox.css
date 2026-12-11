@@ -1,0 +1,15 @@
+.gsap-boxes ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+
+.gsap-boxes ul li {
+  width: 100px;
+  height: 100px;
+  background-color: #ddd;
+}
+
+.gsap-boxes ul li:nth-child(even) {
+  background-color: orange;
+}
