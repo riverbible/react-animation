@@ -7,7 +7,36 @@ const STAR = 'M511.267,197.258c-1.764-5.431-6.457-9.389-12.107-10.209l-158.723-2
 function StarPath() {
   const pathRef = useRef(null)
   const icoRef = useRef(null)
+  // 화면에 처음 나타날 때 한 번 시작, 사라질 때 정리
+  // 화면에 처음 나타날 때 한 번 시작, 사라질 때 정리
+  useEffect(() => {
+    const path = pathRef.current
 
+    // 1) 선을 한 번만 그리고 멈춤 (loop · alternate 없음)
+    const draw = animate(svg.createDrawable(path), {
+      draw: ['0 0', '0 1'],
+      duration: 1500,
+      ease: 'inOutSine',
+    })
+
+    // 2) 다 그린 뒤(1.5초) 네모가 나타나서
+    const fade = animate(icoRef.current, { opacity: 1, delay: 1500, duration: 500 })
+
+    // 3) 별 테두리를 따라 계속 돈다
+    const move = animate(icoRef.current, {
+      ...svg.createMotionPath(path),
+      ease: 'linear',
+      duration: 10000,
+      delay: 1500,
+      loop: true,
+    })
+
+    return () => {
+      draw.revert()
+      fade.revert()
+      move.revert()
+    }
+  }, [])
   return (
     <section className="star-path">
       <div className="stage">

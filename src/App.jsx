@@ -8,9 +8,9 @@ function App() {
   return (
     <div>
       <StarPath />
-      {/* <DayNight /> */}
-      {/* <NameDraw /> */}
-      {/* <DrawIcons /> */}
+      <DayNight />
+      <NameDraw />
+      <DrawIcons />
     </div>
   )
 }
