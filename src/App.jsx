@@ -1,11 +1,11 @@
 import './App.css'
-import FadeUp from './assets/components/FadeUp'
-import GsapBox from './assets/components/GsapBox'
-import GsapScroll from './assets/components/GsapScroll'
-import Parallex from './assets/components/Parallex'
-import TagRain from './assets/components/TagRain'
-import Typing from './assets/components/Typing'
-import Typing2 from './assets/components/Typing2'
+import FadeUp from './components/FadeUp'
+import GsapBox from './components/GsapBox'
+import GsapScroll from './components/GsapScroll'
+import Parallex from './components/Parallex'
+import TagRain from './components/TagRain'
+import Typing from './components/Typing'
+import Typing2 from './components/Typing2'
 
 function App() {
   return (
