@@ -1,0 +1,16 @@
+.zoom {
+  background: #111;
+}
+
+.zoom-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+}
+
+.zoom-card h2 {
+  font-size: 8vw;
+}

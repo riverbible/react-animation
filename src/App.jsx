@@ -8,6 +8,7 @@ import 'lenis/dist/lenis.css'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import { useEffect } from 'react'
+import gsap from 'gsap'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 

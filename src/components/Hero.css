@@ -1,0 +1,14 @@
+.hero {
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero h1 {
+  font-size: 64px;
+}
+
+.hero p {
+  color: #aaa;
+  padding: 0 20px;
+  text-align: center;
+}

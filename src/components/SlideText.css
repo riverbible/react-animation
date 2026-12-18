@@ -1,0 +1,15 @@
+.slide {
+  justify-content: flex-start;
+  background: #ff98a2;
+  color: #111;
+  overflow: hidden;
+  /* 긴 글자가 화면 밖으로 나가도 가로 스크롤 안 생기게 */
+}
+
+/* 글자가 화면보다 길어야 옆으로 지나가는 게 보여요 */
+.slide-text {
+  font-size: 16vw;
+  white-space: nowrap;
+  /* 한 줄로! */
+  padding-left: 10vw;
+}
