@@ -1,22 +1,38 @@
 import './App.css'
-import FadeUp from './components/FadeUp'
-import GsapBox from './components/GsapBox'
-import GsapScroll from './components/GsapScroll'
-import Parallex from './components/Parallex'
-import TagRain from './components/TagRain'
-import Typing from './components/Typing'
-import Typing2 from './components/Typing2'
+import Hero from './components/Hero'
+import Outtro from './components/Outtro'
+import SlideText from './components/SlideText'
+import ZoomCard from './components/ZoomCard'
+import Lenis from 'lenis'
+import 'lenis/dist/lenis.css'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { useGSAP } from '@gsap/react'
+import { useEffect } from 'react'
+
+gsap.registerPlugin(ScrollTrigger, useGSAP)
+
+ScrollTrigger.config({ ignoreMobileResize: true })
 
 function App() {
+  useEffect(() => {
+    const lenis = new Lenis()
+
+    lenis.on('scroll', ScrollTrigger.update)
+    const update = (time) => lenis.raf(time * 1000)
+    gsap.ticker.add(update)
+    gsap.ticker.lagSmoothing(0)
+
+    return () => {
+      gsap.ticker.remove(update)
+      lenis.destroy()
+    }
+  }, [])
   return (
     <>
-      <TagRain />
-      <Parallex />
-      <GsapBox />
-      <GsapScroll />
-      <FadeUp />
-      <Typing2 />
-      <Typing />
+      <Hero />
+      <SlideText />
+      <ZoomCard />
+      <Outtro />
     </>
   )
 }

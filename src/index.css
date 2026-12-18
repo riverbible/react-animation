@@ -1,12 +1,19 @@
+/* src/App.css — 공통 스타일만 (섹션별 스타일은 components/ 안 CSS 파일에) */
 * {
   margin: 0;
-  padding: 0;
   box-sizing: border-box;
+}
+
+body {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  background: #111;
+  color: #fff;
 }
 
 section {
   height: 100vh;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
