@@ -1,0 +1,44 @@
+.tower {
+  position: relative;
+  /* 글자와 버튼의 기준 */
+  background: #ffe8cc;
+}
+
+/* 폰에서 위아래로 밀면 페이지가 스크롤되게 */
+.tower canvas {
+  touch-action: pan-y !important;
+}
+
+/* 글자를 Canvas 위에 겹치기 (글자는 3단계에서 넣음) */
+.tower h2 {
+  position: absolute;
+  top: 8vh;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #343a40;
+  font-size: clamp(28px, 4vw, 56px);
+  pointer-events: none;
+  /* 마우스가 글자를 지나 Canvas에 닿게 */
+}
+
+/* 다시 쌓기 버튼: 아래 가운데 (버튼은 3단계에서 넣음) */
+.tower button {
+  position: absolute;
+  bottom: 6vh;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 8px;
+  background: #343a40;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* 버튼에 마우스를 올렸을 때 */
+.tower button:hover {
+  background: #d9480f;
+}
